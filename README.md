@@ -46,14 +46,14 @@
 
 | # | 프로젝트 | 기법 | 상태 |
 |:--:|---|---|:--:|
-| 01 | [보스턴 하우징 가격 결정요인]() | 선형회귀 | ![완료](https://img.shields.io/badge/완료-2EA043?style=flat-square) |
-| 02 | 보험료 결정요인 | 선형회귀 | ![완료](https://img.shields.io/badge/완료-2EA043?style=flat-square) |
+| 01 | [보스턴 하우징 가격 결정요인](https://github.com/Jae1-99999/test/tree/main/%EA%B0%9C%EC%9D%B8%ED%8F%AC%ED%8F%B4(ing)/01_[%EC%84%A0%ED%98%95%ED%9A%8C%EA%B7%80]_%EB%B3%B4%EC%8A%A4%ED%84%B4_%ED%95%98%EC%9A%B0%EC%A7%95) | 선형회귀 | ![완료](https://img.shields.io/badge/완료-2EA043?style=flat-square) |
+| 02 | [보험료 결정요인](https://github.com/Jae1-99999/test/tree/main/%EA%B0%9C%EC%9D%B8%ED%8F%AC%ED%8F%B4(ing)/02_[%EC%84%A0%ED%98%95%ED%9A%8C%EA%B7%80]_%EB%B3%B4%ED%97%98%EB%A3%8C_%EA%B2%B0%EC%A0%95%EC%9A%94%EC%9D%B8) | 선형회귀 | ![완료](https://img.shields.io/badge/완료-2EA043?style=flat-square) |
 | 03 | 다이아몬드 가격 예측 | 선형회귀 | ![완료](https://img.shields.io/badge/완료-2EA043?style=flat-square) |
 | 04 | 하우징 데이터셋 | 선형회귀 | ![완료](https://img.shields.io/badge/완료-2EA043?style=flat-square) |
-| 05 | 사과 품종 분류 | 로지스틱 회귀 | ![완료](https://img.shields.io/badge/완료-2EA043?style=flat-square) |
+| 05 | [사과 품종 분류](https://github.com/Jae1-99999/test/tree/main/%EA%B0%9C%EC%9D%B8%ED%8F%AC%ED%8F%B4(ing)/05_[%EB%A1%9C%EC%A7%80%EC%8A%A4%ED%8B%B1]_%EC%82%AC%EA%B3%BC_%ED%92%88%EC%A2%85_%EB%B6%84%EB%A5%98) | 로지스틱 회귀 | ![완료](https://img.shields.io/badge/완료-2EA043?style=flat-square) |
 | 06 | 타이타닉 생존 예측 | 로지스틱 회귀 | ![예정](https://img.shields.io/badge/예정-6E7681?style=flat-square) |
-| 07 | 전력피크수요량 예측 및 수요전략 | 머신러닝 · 예측 | ![완료](https://img.shields.io/badge/완료-2EA043?style=flat-square) |
-| 08 | 오분류고객 마케팅 전략 | 머신러닝 · 군집 | ![완료](https://img.shields.io/badge/완료-2EA043?style=flat-square) |
+| 07 | [전력피크수요량 예측 및 수요전략](https://github.com/Jae1-99999/test/tree/main/%EA%B0%9C%EC%9D%B8%ED%8F%AC%ED%8F%B4(ing)/07_[%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D_%EC%98%88%EC%B8%A1]_%EC%A0%84%EB%A0%A5%EC%88%98%EC%9A%94%20%EC%98%88%EC%B8%A1%20%EB%B0%8F%20%EC%88%98%EC%9A%94%EC%A0%84%EB%9E%B5) | 머신러닝 · 예측 | ![완료](https://img.shields.io/badge/완료-2EA043?style=flat-square) |
+| 08 | [오분류고객 마케팅 전략](https://github.com/Jae1-99999/test/blob/main/%EA%B0%9C%EC%9D%B8%ED%8F%AC%ED%8F%B4(ing)/09_[%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D_%EA%B5%B0%EC%A7%91]_%EB%8F%84%EB%A7%A4%EC%97%85%EC%B2%B4_%EB%A7%88%EC%BC%80%ED%8C%85/%EC%98%A4%EB%B6%84%EB%A5%98%EC%9D%98%20%EA%B3%A0%EA%B0%9D%EC%97%90%20%EB%8C%80%ED%95%9C%20%EB%A7%88%EC%BC%80%ED%8C%85.pdf) | 머신러닝 · 군집 | ![완료](https://img.shields.io/badge/완료-2EA043?style=flat-square) |
 | 09 | (미정) | 머신러닝 · 군집 | ![예정](https://img.shields.io/badge/예정-6E7681?style=flat-square) |
 | 10 | (미정) | 머신러닝 · 분류 | ![예정](https://img.shields.io/badge/예정-6E7681?style=flat-square) |
 
